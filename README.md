@@ -8,9 +8,9 @@ This repository contains my personal Visual Studio Code configuration — includ
 
 To get the same look and feel, make sure to install the following extensions:
 
-1. **[Aura Spirit Dracula Theme](https://marketplace.visualstudio.com/items?itemName=...)** – A vibrant, modern dark theme.
-2. **[Catppuccin Perfect Icons](https://marketplace.visualstudio.com/items?itemName=...)** – Sleek and colorful file icons.
-3. **[Custom UI Style](https://marketplace.visualstudio.com/items?itemName=...)** – Additional UI polish for a consistent design.
+1. **[Aura Spirit Dracula Theme](https://marketplace.visualstudio.com/items?itemName=JoseMurilloc.aura-spirit-dracula)** – A vibrant, modern dark theme.
+2. **[Catppuccin Perfect Icons](https://marketplace.visualstudio.com/items?itemName=thang-nm.catppuccin-perfect-icons)** – Sleek and colorful file icons.
+3. **[Custom UI Style](https://marketplace.visualstudio.com/items?itemName=subframe7536.custom-ui-style)** – Additional UI polish for a consistent design.
 
 ---
 
